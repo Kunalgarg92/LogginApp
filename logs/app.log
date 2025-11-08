@@ -1,0 +1,6 @@
+[2025-11-07 15:32:15] [DEBUG] logging - Entering in method main
+[2025-11-07 15:32:15] [DEBUG] logging - Debug Message — For developer analysis
+[2025-11-07 15:32:15] [INFO ] logging - Info Message — Normal flow information
+[2025-11-07 15:32:15] [WARN ] logging - Warning Message — Something might be off
+[2025-11-07 15:32:15] [ERROR] logging - Error Message — Something failed
+[2025-11-07 15:32:15] [FATAL] logging - Fatal Message — Critical system failure
